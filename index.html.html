@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Danh Sách Thẻ HTML Tiếng Việt</title>
+    <style>
+        body { font-family: Arial, sans-serif; line-height: 1.6; color: #333; max-width: 1000px; margin: 0 auto; padding: 20px; background-color: #f4f7f6; }
+        h1 { text-align: center; color: #2c3e50; border-bottom: 2px solid #2c3e50; padding-bottom: 10px; }
+        h2 { background-color: #2980b9; color: white; padding: 10px; border-radius: 5px; margin-top: 30px; }
+        table { width: 100%; border-collapse: collapse; margin: 15px 0; background-color: white; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+        th, td { border: 1px solid #ddd; padding: 12px; text-align: left; }
+        th { background-color: #ecf0f1; font-weight: bold; width: 25%; }
+        tr:nth-child(even) { background-color: #f9f9f9; }
+        code { background-color: #eee; padding: 2px 5px; border-radius: 3px; color: #d63384; font-weight: bold; }
+        .deprecated { color: #a94442; background-color: #f2dede; font-size: 0.9em; padding: 2px 5px; border-radius: 3px; }
+    </style>
+</head>
+<body>
+
+    <h1>Từ Điển Thẻ HTML (Tiếng Việt)</h1>
+
+    <!-- NHÓM CƠ BẢN -->
+    <h2>1. Cấu trúc cơ bản & Hệ thống</h2>
+    <table>
+        <tr><th>Thẻ</th><th>Mô tả</th></tr>
+        <tr><td><code>&lt;!DOCTYPE&gt;</code></td><td>Khai báo kiểu dữ liệu tài liệu (luôn ở đầu trang).</td></tr>
+        <tr><td><code>&lt;html&gt;</code></td><td>Thẻ gốc của một tài liệu HTML.</td></tr>
+        <tr><td><code>&lt;head&gt;</code></td><td>Chứa thông tin meta, tiêu đề trang, liên kết CSS.</td></tr>
+        <tr><td><code>&lt;body&gt;</code></td><td>Chứa toàn bộ nội dung hiển thị của trang web.</td></tr>
+        <tr><td><code>&lt;title&gt;</code></td><td>Tiêu đề của trang web (hiển thị trên tab trình duyệt).</td></tr>
+        <tr><td><code>&lt;meta&gt;</code></td><td>Cung cấp siêu dữ liệu (metadata) về tài liệu.</td></tr>
+        <tr><td><code>&lt;!--...--&gt;</code></td><td>Dùng để viết chú thích (không hiển thị trên web).</td></tr>
+    </table>
+
+    <!-- ĐỊNH DẠNG VĂN BẢN -->
+    <h2>2. Định dạng Văn bản</h2>
+    <table>
+        <tr><th>Thẻ</th><th>Mô tả</th></tr>
+        <tr><td><code>&lt;h1&gt; đến &lt;h6&gt;</code></td><td>Các tiêu đề từ mức 1 (lớn nhất) đến mức 6.</td></tr>
+        <tr><td><code>&lt;p&gt;</code></td><td>Định nghĩa một đoạn văn bản.</td></tr>
+        <tr><td><code>&lt;br&gt;</code></td><td>Ngắt dòng đơn.</td></tr>
+        <tr><td><code>&lt;hr&gt;</code></td><td>Đường kẻ ngang phân chia nội dung.</td></tr>
+        <tr><td><code>&lt;strong&gt;</code></td><td>Văn bản quan trọng (thường in đậm).</td></tr>
+        <tr><td><code>&lt;em&gt;</code></td><td>Văn bản nhấn mạnh (thường in nghiêng).</td></tr>
+        <tr><td><code>&lt;blockquote&gt;</code></td><td>Đoạn trích dẫn từ nguồn khác.</td></tr>
+        <tr><td><code>&lt;span&gt;</code></td><td>Vùng chọn dòng (inline) để định dạng CSS.</td></tr>
+        <tr><td><code>&lt;div&gt;</code></td><td>Khối nội dung (block) để phân chia bố cục.</td></tr>
+    </table>
+
+    <!-- LIÊN KẾT & HÌNH ẢNH -->
+    <h2>3. Liên kết & Đa phương tiện</h2>
+    <table>
+        <tr><th>Thẻ</th><th>Mô tả</th></tr>
+        <tr><td><code>&lt;a&gt;</code></td><td>Tạo siêu liên kết (Hyperlink).</td></tr>
+        <tr><td><code>&lt;img&gt;</code></td><td>Chèn hình ảnh.</td></tr>
+        <tr><td><code>&lt;audio&gt;</code></td><td>Chèn nội dung âm thanh.</td></tr>
+        <tr><td><code>&lt;video&gt;</code></td><td>Chèn nội dung video.</td></tr>
+        <tr><td><code>&lt;source&gt;</code></td><td>Xác định nguồn tệp cho audio hoặc video.</td></tr>
+        <tr><td><code>&lt;iframe&gt;</code></td><td>Nhúng một trang web khác vào trang hiện tại.</td></tr>
+    </table>
+
+    <!-- DANH SÁCH & BẢNG -->
+    <h2>4. Danh sách & Bảng</h2>
+    <table>
+        <tr><th>Thẻ</th><th>Mô tả</th></tr>
+        <tr><td><code>&lt;ul&gt;</code></td><td>Danh sách không thứ tự (dấu chấm đầu dòng).</td></tr>
+        <tr><td><code>&lt;ol&gt;</code></td><td>Danh sách có thứ tự (1, 2, 3...).</td></tr>
+        <tr><td><code>&lt;li&gt;</code></td><td>Phần tử trong danh sách.</td></tr>
+        <tr><td><code>&lt;table&gt;</code></td><td>Định nghĩa một bảng dữ liệu.</td></tr>
+        <tr><td><code>&lt;tr&gt;</code></td><td>Hàng trong bảng (Table Row).</td></tr>
+        <tr><td><code>&lt;td&gt;</code></td><td>Ô dữ liệu trong bảng (Table Data).</td></tr>
+        <tr><td><code>&lt;th&gt;</code></td><td>Ô tiêu đề trong bảng (Table Header).</td></tr>
+    </table>
+
+    <!-- BIỂU MẪU -->
+    <h2>5. Biểu mẫu (Form) & Nhập liệu</h2>
+    <table>
+        <tr><th>Thẻ</th><th>Mô tả</th></tr>
+        <tr><td><code>&lt;form&gt;</code></td><td>Tạo biểu mẫu để người dùng nhập dữ liệu.</td></tr>
+        <tr><td><code>&lt;input&gt;</code></td><td>Ô nhập dữ liệu (văn bản, mật khẩu, checkbox...).</td></tr>
+        <tr><td><code>&lt;button&gt;</code></td><td>Nút bấm.</td></tr>
+        <tr><td><code>&lt;textarea&gt;</code></td><td>Ô nhập văn bản nhiều dòng.</td></tr>
+        <tr><td><code>&lt;select&gt;</code></td><td>Danh sách thả xuống (dropdown list).</td></tr>
+        <tr><td><code>&lt;option&gt;</code></td><td>Lựa chọn trong danh sách thả xuống.</td></tr>
+        <tr><td><code>&lt;label&gt;</code></td><td>Nhãn dán cho các ô nhập liệu.</td></tr>
+    </table>
+
+    <!-- CÁC THẺ LỖI THỜI -->
+    <h2>6. Thẻ cũ (Không nên dùng trong HTML5)</h2>
+    <table>
+        <tr><th>Thẻ</th><th>Ghi chú</th></tr>
+        <tr><td><code>&lt;acronym&gt;</code></td><td><span class="deprecated">Thay bằng &lt;abbr&gt;</span></td></tr>
+        <tr><td><code>&lt;center&gt;</code></td><td><span class="deprecated">Nên dùng CSS (text-align: center)</span></td></tr>
+        <tr><td><code>&lt;font&gt;</code></td><td><span class="deprecated">Dùng CSS để chỉnh font màu</span></td></tr>
+        <tr><td><code>&lt;frame&gt; / &lt;frameset&gt;</code></td><td><span class="deprecated">Không còn hỗ trợ trong HTML5</span></td></tr>
+        <tr><td><code>&lt;strike&gt;</code></td><td><span class="deprecated">Thay bằng &lt;del&gt; hoặc &lt;s&gt;</span></td></tr>
+    </table>
+
+    <footer style="text-align: center; margin-top: 50px; color: #888;">
+        <p>Tài liệu học tập HTML - Chúc bạn học tốt!</p>
+    </footer>
+
+</body>
+</html>
